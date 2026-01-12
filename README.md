@@ -62,6 +62,14 @@ python -m optimization.topk_analysis
 ```
 *Outputs: `outputs/plots/chunking_comparison.png`, `outputs/plots/topk_vs_recall.png`*
 
+## 📚 Documentation
+
+Detailed guides explaining the conceptual backbone of this repository:
+
+*   [**System Architecture**](docs/rag_architecture.md): Data flow, component hierarchy, and tech stack details.
+*   [**Chunking Strategies**](docs/chunking_strategies.md): Analysis of Fixed vs. Recursive vs. Semantic splitting.
+*   [**Evaluation Metrics**](docs/evaluation_in_rag.md): Explanation of Recall@k, MRR, and RAGAS metrics.
+
 ## 📂 Repository Structure
 
 | Directory | Description |
