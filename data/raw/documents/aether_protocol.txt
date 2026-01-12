@@ -1,0 +1,20 @@
+# The Aether Protocol: Distributed Intelligence
+**Version 2.0 (2025)**
+
+## Abstract
+The Aether Protocol is a decentralized consensus mechanism for distributed artificial intelligence agents. It allows agents to share knowledge updates without exposing raw training data, preserving privacy via homomorphic encryption.
+
+## Architecture
+### Node Types
+1. **Compute Nodes:** Perform heavy inference and gradient calculations.
+2. **Aggregator Nodes:** Combine encrypted weights using the FedAvg-Pro algorithm.
+3. **Validator Nodes:** auditing the integrity of weight updates using Zero-Knowledge Proofs (ZK-SNARKs).
+
+## Consensus Mechanism
+Aether uses "Proof of Utility" (PoU). Nodes are rewarded based on the utility improvement their updates bring to the global model, measured against a hold-out validation set.
+
+### Slashing Conditions
+If a validator defects or attempts to poison the model, their staked tokens (AETH) are slashed. Malicious updates are identified by the "Sentinel" sub-system which runs anomaly detection on weight distributions.
+
+## Network Latency
+The protocol guarantees a maximum round-trip time of 500ms for 99% of transactions within the same geographic shard. Cross-shard communication relies on the "Wormhole" bridge, which adds ~120ms latency.

@@ -1,0 +1,38 @@
+[
+  {
+    "page_content": "# The Aether Protocol: Distributed Intelligence\n**Version 2.0 (2025)**\n\n## Abstract\nThe Aether Protocol is a decentralized consensus mechanism for distributed artificial intelligence agents. It allows agents to share knowledge updates without exposing raw training data, preserving privacy via homomorphic encryption.\n\n## Architecture\n### Node Types\n1. **Compute Nodes:** Perform heavy inference and gradient calculations.\n2. **Aggregator Nodes:** Combine encrypted weights using the FedAvg-Pro",
+    "metadata": {
+      "source": "aether_protocol.txt"
+    }
+  },
+  {
+    "page_content": "Combine encrypted weights using the FedAvg-Pro algorithm.\n3. **Validator Nodes:** auditing the integrity of weight updates using Zero-Knowledge Proofs (ZK-SNARKs).\n\n## Consensus Mechanism\nAether uses \"Proof of Utility\" (PoU). Nodes are rewarded based on the utility improvement their updates bring to the global model, measured against a hold-out validation set.\n\n### Slashing Conditions\nIf a validator defects or attempts to poison the model, their staked tokens (AETH) are slashed. Malicious",
+    "metadata": {
+      "source": "aether_protocol.txt"
+    }
+  },
+  {
+    "page_content": "their staked tokens (AETH) are slashed. Malicious updates are identified by the \"Sentinel\" sub-system which runs anomaly detection on weight distributions.\n\n## Network Latency\nThe protocol guarantees a maximum round-trip time of 500ms for 99% of transactions within the same geographic shard. Cross-shard communication relies on the \"Wormhole\" bridge, which adds ~120ms latency.",
+    "metadata": {
+      "source": "aether_protocol.txt"
+    }
+  },
+  {
+    "page_content": "# Nexus-9 Quantum Processor Technical Manual\n\n## 1. Overview\nThe Nexus-9 is a 5th generation quantum processing unit (QPU) designed for high-coherence qubit operations. It utilizes a superconducting transmon architecture with a tunable coupler design to minimize crosstalk.\n\n## 2. Specifications\n- **Qubit Count:** 128 physical qubits\n- **Coherence Time (T1):** 150 microseconds (avg)\n- **Gate Fidelity (1-qubit):** 99.9%\n- **Gate Fidelity (2-qubit):** 99.5%\n- **Connectivity:** Hexagonal lattice\n\n##",
+    "metadata": {
+      "source": "nexus9_manual.txt"
+    }
+  },
+  {
+    "page_content": "99.5%\n- **Connectivity:** Hexagonal lattice\n\n## 3. Cooling System\nThe Nexus-9 requires a dilution refrigerator independent cooling loop operating at 10mK. The proprietary \"CryoSilent\" system reduces vibrational noise by 40% compared to previous generations (Nexus-8).\n\n### 3.1 Helium Mixture\nThe system uses a 3He/4He mixture. The mixture ratio must be maintained at a strict 15% 3He concentration for optimal cooling power at the mixing chamber.\n\n## 4. Control Electronics\nPulse shaping is handled",
+    "metadata": {
+      "source": "nexus9_manual.txt"
+    }
+  },
+  {
+    "page_content": "4. Control Electronics\nPulse shaping is handled by the Q-Drive FPGA cluster. Each qubit is controlled by a dedicated DAC channel with 14-bit resolution and 5 GS/s sampling rate.\n\n## 5. Troubleshooting\n- **Error Code 0x45:** Pulse synchronization failure. Check the Q-Drive clock source.\n- **Error Code 0x88:** Temperature drift detected. Verify helium flow rates.",
+    "metadata": {
+      "source": "nexus9_manual.txt"
+    }
+  }
+]
